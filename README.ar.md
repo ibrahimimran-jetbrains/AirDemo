@@ -2,6 +2,8 @@
 
 # AirDemo
 
+[English](README.md) · [Español](README.es.md)
+
 تطبيق "مرحباً بالعالم" بسيط مبني باستخدام [React](https://react.dev/) 19 و[Vite](https://vite.dev/).
 
 ## البدء
