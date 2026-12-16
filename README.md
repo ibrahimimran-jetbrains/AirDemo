@@ -1,5 +1,7 @@
 # AirDemo
 
+[العربية](README.ar.md) · [Español](README.es.md)
+
 A minimal "Hello World" application built with [React](https://react.dev/) 19 and [Vite](https://vite.dev/).
 
 ## Getting started
