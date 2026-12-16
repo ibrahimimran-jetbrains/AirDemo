@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap');
+:root { font-family: 'DM Sans', sans-serif; color: #283c35; background: #f7f7f0; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+#root { width: 100%; max-width: none; text-align: left; display: block; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid #e9a77f; outline-offset: 3px; }
+.app { min-height: 100vh; background: #f7f7f0; }
+.page-shell { max-width: 1360px; margin: 0 auto; padding: 0 70px; }
+.topbar { height: 88px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #e3e8dc; }
+.brand { color: #29483b; text-decoration: none; font-size: 20px; font-weight: 700; letter-spacing: -1px; display: flex; align-items: center; gap: 9px; }
+.brand-icon { width: 29px; height: 29px; border-radius: 9px; background: #325d49; color: white; display: grid; place-items: center; font-size: 17px; }
+.brand-dot { color: #e5a27b; margin-left: -9px; }
+.topbar-note, .eyebrow, .date, .task-total, .bottom-note { font-size: 10px; font-weight: 700; letter-spacing: 1.5px; }
+.topbar-note { color: #a3ada1; }
+.workspace { max-width: 690px; margin: 0 auto; padding: 76px 0 45px; }
+.heading-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 36px; }
+.eyebrow { color: #6b8d79; margin: 0 0 20px; }
+.sun { color: #da9d73; font-size: 17px; vertical-align: -2px; margin-right: 5px; }
+h1, h2, p { margin: 0; }
+h1 { font-family: 'DM Serif Display', Georgia, serif; color: #29483b; font-size: clamp(46px, 6vw, 66px); font-weight: 400; line-height: 1.03; letter-spacing: -1.7px; }
+h1 em { color: #8eac8c; font-weight: 400; }
+.intro { margin-top: 20px; color: #89988b; font-size: 14px; line-height: 1.6; }
+.heading-doodle { color: #e9bb98; font-size: 84px; transform: rotate(-15deg); margin-right: 32px; }
+.list-card { background: #fff; border: 1px solid #ebeee5; border-radius: 15px; padding: 30px 32px 0; box-shadow: 0 15px 45px #334e3710; }
+.card-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; }
+.date { color: #9caa9e; text-transform: uppercase; margin-bottom: 8px; }
+h2 { color: #30493d; font-family: 'DM Serif Display', Georgia, serif; font-size: 28px; font-weight: 400; }
+h2 span { color: #dfab87; font-family: sans-serif; font-size: 17px; vertical-align: 5px; }
+.count-badge { border-radius: 20px; padding: 8px 12px; background: #eef4eb; color: #6a8b71; font-size: 11px; font-weight: 700; }
+.add-form { display: flex; align-items: center; gap: 12px; border: 1px solid #e6ebe2; background: #fafbf8; border-radius: 9px; padding: 6px 6px 6px 15px; }
+.input-plus { font-size: 22px; color: #9eafa0; font-weight: 400; }
+.add-form input { min-width: 0; flex: 1; border: 0; outline: 0; background: transparent; color: #30493d; font-size: 13px; }
+.add-form input::placeholder { color: #adb9ad; }
+.add-form input:focus-visible { outline: 2px solid #e9a77f; outline-offset: 3px; }
+.add-form button { border: 0; border-radius: 6px; background: #345f4a; color: white; padding: 11px 15px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.add-form button span { margin-left: 8px; }
+.add-form button:hover { background: #284c3b; }
+.list-toolbar { display: flex; justify-content: space-between; align-items: center; margin-top: 27px; border-bottom: 1px solid #edf0ea; }
+.filters { display: flex; gap: 23px; }
+.filters button { border: 0; border-bottom: 2px solid transparent; background: none; color: #a2ada3; padding: 0 0 12px; font-size: 12px; font-weight: 600; }
+.filters button.selected { color: #365e49; border-color: #719c7a; }
+.task-total { color: #bbc5ba; padding-bottom: 12px; font-size: 9px; }
+.task-list { list-style: none; padding: 0; margin: 0; }
+.task { min-height: 58px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #f0f2ed; }
+.task label { display: flex; align-items: center; flex: 1; min-width: 0; gap: 13px; cursor: pointer; font-size: 13px; color: #4d6255; }
+.task label input { position: absolute; opacity: 0; }
+.checkmark { width: 19px; height: 19px; border: 1.5px solid #cbd8ca; border-radius: 50%; display: grid; place-items: center; color: transparent; font-size: 12px; flex: none; }
+.task input:focus-visible + .checkmark { outline: 3px solid #e9a77f; outline-offset: 3px; }
+.task input:checked + .checkmark { background: #83a88a; border-color: #83a88a; color: white; }
+.task-title { overflow-wrap: anywhere; }
+.done .task-title { color: #acb9ac; text-decoration: line-through; }
+.delete-button { border: 0; background: transparent; color: #b9c5b8; font-size: 22px; padding: 8px; }
+.delete-button:hover { color: #bd715e; }
+.empty-state { text-align: center; padding: 42px 10px 45px; color: #a6b5a5; }
+.empty-state > span { display: block; color: #d6e4d1; font-size: 34px; margin-bottom: 10px; }
+.empty-state p { color: #718b76; font-family: 'DM Serif Display', Georgia, serif; font-size: 19px; }
+.empty-state small { display: block; margin-top: 7px; font-size: 12px; }
+.card-footer { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 20px 0; color: #a2afa2; font-size: 11px; }
+.footer-sparkle { color: #d9a47f; margin-right: 5px; }
+.card-footer button { border: 0; background: none; color: #8c9d8c; font-size: 11px; text-decoration: underline; text-underline-offset: 3px; padding: 0; }
+.card-footer button:disabled { opacity: .45; cursor: default; }
+.bottom-note { text-align: center; color: #b5c1b2; margin-top: 35px; font-size: 9px; }
+.bottom-note span { color: #dcae8f; font-size: 14px; margin-left: 5px; }
+@media (max-width: 600px) {
+  .page-shell { padding: 0 20px; }
+  .topbar { height: 72px; }
+  .topbar-note { display: none; }
+  .workspace { padding-top: 54px; }
+  .heading-doodle { font-size: 52px; margin-right: 0; }
+  .list-card { padding: 24px 20px 0; }
+  .intro { max-width: 250px; }
+  .filters { gap: 16px; }
+  .card-footer { align-items: flex-start; }
+}
